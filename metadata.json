@@ -1,0 +1,8 @@
+{
+  "name": "Chess Master",
+  "description": "Mobile-first chess platform with local Stockfish WASM analysis, calibrated bots, real-time multiplayer, tactical puzzles, and interactive lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
